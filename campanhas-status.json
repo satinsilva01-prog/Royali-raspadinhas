@@ -4,7 +4,8 @@
     "1afbfb94-126b-442c-a880-548fd996e18b": "deleted",
     "8efc9460-48ac-482a-802e-0ec31225fac0": "deleted",
     "e5865d70-edc7-4b4c-9c86-23e95de24418": "deleted",
-    "1d4e9652-960d-430d-8360-e638b42ab0c6": "deleted"
+    "1d4e9652-960d-430d-8360-e638b42ab0c6": "deleted",
+    "d81eae63-7884-4c9a-904c-380258bdbb84": "finished"
   },
   "periods": {
     "1afbfb94-126b-442c-a880-548fd996e18b": {
@@ -38,6 +39,12 @@
       "timeRule": true
     },
     "d81eae63-7884-4c9a-904c-380258bdbb84": {
+      "begin": "2026-12-05T09:00",
+      "scratch": "2026-12-05T18:00",
+      "redeem": "2026-12-05T21:00",
+      "timeRule": false
+    },
+    "4fe997ed-23a5-4d8b-8e4d-942c566de9b9": {
       "begin": "2026-12-05T09:00",
       "scratch": "2026-12-05T18:00",
       "redeem": "2026-12-05T21:00",
