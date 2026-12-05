@@ -1,10 +1,47 @@
 {
   "version": 1,
   "blocked": {
-    "5e0ddd76-88c5-42f4-bf41-344d0ea2eb7a": "deleted",
-    "aab40208-1c8c-42b0-b3e3-7748aeee7d60": "deleted",
-    "c6336201-758c-482d-92b1-19e30719ebc8": "deleted",
-    "d0092f92-7adc-40de-a282-6ae37dfd9ccb": "deleted",
-    "7ea2a6db-e9d7-4b81-858d-5b6b317751e3": "deleted"
+    "1afbfb94-126b-442c-a880-548fd996e18b": "deleted",
+    "8efc9460-48ac-482a-802e-0ec31225fac0": "deleted",
+    "e5865d70-edc7-4b4c-9c86-23e95de24418": "deleted",
+    "1d4e9652-960d-430d-8360-e638b42ab0c6": "deleted"
+  },
+  "periods": {
+    "1afbfb94-126b-442c-a880-548fd996e18b": {
+      "begin": "2026-12-04T09:00",
+      "scratch": "2026-12-04T18:00",
+      "redeem": "2026-12-04T21:00",
+      "timeRule": true
+    },
+    "8efc9460-48ac-482a-802e-0ec31225fac0": {
+      "begin": "2026-12-04T09:00",
+      "scratch": "2026-12-04T18:00",
+      "redeem": "2026-12-04T21:00",
+      "timeRule": true
+    },
+    "e5865d70-edc7-4b4c-9c86-23e95de24418": {
+      "begin": "2026-12-04T06:00",
+      "scratch": "2026-12-04T18:00",
+      "redeem": "2026-12-04T21:00",
+      "timeRule": true
+    },
+    "1d4e9652-960d-430d-8360-e638b42ab0c6": {
+      "begin": "2026-12-04T06:00",
+      "scratch": "2026-12-04T18:00",
+      "redeem": "2026-12-04T21:00",
+      "timeRule": true
+    },
+    "69ae0870-0694-42ec-9eed-9dfc146b7304": {
+      "begin": "2026-12-04T06:00",
+      "scratch": "2026-12-04T21:00",
+      "redeem": "2026-12-04T21:00",
+      "timeRule": true
+    },
+    "d81eae63-7884-4c9a-904c-380258bdbb84": {
+      "begin": "2026-12-05T09:00",
+      "scratch": "2026-12-05T18:00",
+      "redeem": "2026-12-05T21:00",
+      "timeRule": false
+    }
   }
 }
