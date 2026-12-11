@@ -16,7 +16,13 @@
       "scratch": "2026-12-05T18:00",
       "redeem": "2026-12-05T21:00",
       "timeRule": false
+    },
+    "214989b0-6620-4988-bf2a-f3fb51d932d1": {
+      "begin": "2026-12-11T00:00",
+      "scratch": "2026-12-11T23:59",
+      "redeem": "2026-12-11T23:59",
+      "timeRule": true
     }
   },
-  "publicationV21": "afda9c35-4bba-45a3-98f0-567968b8d0a6"
+  "publicationV21": "815fdece-cce1-4fd1-b6cc-c925c89c30ef"
 }
