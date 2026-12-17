@@ -23,7 +23,13 @@
       "scratch": "2026-12-11T23:59",
       "redeem": "2026-12-11T23:59",
       "timeRule": true
+    },
+    "22b48748-d951-4301-bb07-20eafd7d6c0b": {
+      "begin": "2026-12-17T00:00",
+      "scratch": "2026-12-17T23:59",
+      "redeem": "2026-12-17T23:59",
+      "timeRule": true
     }
   },
-  "publicationV21": "d3b286e3-2341-4625-ab7f-5bc91c0f501c"
+  "publicationV21": "9bbdf369-edc6-4809-bef2-eba0a73e3e69"
 }
